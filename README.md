@@ -95,7 +95,7 @@ Nessa atividade, Trabalhei com informações sobre cargos e profissões, organiz
 
 
 ## Regressão linear Temperatura (Colab)
-[**Acessar o código do colab**]
+[**Acessar o código do colab**](https://github.com/iswabwwwla/Informatica-aplicada-a-logistica/blob/main/RL.ipynb)
 
 ## Regressão linear com Google Colab e Excel
 <img width="999" height="401" alt="image" src="https://github.com/user-attachments/assets/46ad95d4-622f-4e8a-ae7b-64630723435b" />
