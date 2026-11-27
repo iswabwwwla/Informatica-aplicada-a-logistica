@@ -95,7 +95,10 @@ Nessa atividade, Trabalhei com informações sobre cargos e profissões, organiz
 
 
 ## Regressão linear Temperatura (Colab)
+<img width="717" height="432" alt="image" src="https://github.com/user-attachments/assets/890f1f7b-fbc3-4272-bb92-f19f4bfd34a1" />
+
 [**Acessar o código do colab**](https://github.com/iswabwwwla/Informatica-aplicada-a-logistica/blob/main/RL.ipynb)
+Essa atividade foi minha primeira interação com google colab, Onde no colab eu li a planilha e gerei um gráfico de dispersão utilizando a IA do app!
 
 ## Regressão linear com Google Colab e Excel
 <img width="999" height="401" alt="image" src="https://github.com/user-attachments/assets/46ad95d4-622f-4e8a-ae7b-64630723435b" />
