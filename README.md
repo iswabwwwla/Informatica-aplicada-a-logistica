@@ -10,6 +10,7 @@ Este repositório reúne algumas das atividades que desenvolvi durante a discipl
 - [Elaboração de gráficos no Power BI com os dados da ANTT](#elaboração-de-gráficos-no-power-bi-com-os-dados-da-antt)
 - [Elaboração de gráficos no Power BI com os dados de Brumadinho](#elaboração-de-gráficos-no-power-bi-com-os-dados-de-brumadinho)
 - [Power BI Com figuras](#Power-BI-Com-figuras)
+- [Regressão linear Temperatura (Colab)](#Regressão-linear-Temperatura (Colab))
 - [Regressão linear com Google Colab e Excel](#regressão-linear-com-google-colab-e-excel)
 - [Dashboard Expectativa de vida](#Dashboard-Expectativa-de-vida)
 - [Regressão linear de nupcialidade](#Regressão-linear-de-nupcialidade)
@@ -98,6 +99,7 @@ Nessa atividade, Trabalhei com informações sobre cargos e profissões, organiz
 <img width="717" height="432" alt="image" src="https://github.com/user-attachments/assets/890f1f7b-fbc3-4272-bb92-f19f4bfd34a1" />
 
 [**Acessar o código do colab**](https://github.com/iswabwwwla/Informatica-aplicada-a-logistica/blob/main/RL.ipynb)
+
 Essa atividade foi minha primeira interação com google colab, Onde no colab eu li a planilha e gerei um gráfico de dispersão utilizando a IA do app!
 
 ## Regressão linear com Google Colab e Excel
