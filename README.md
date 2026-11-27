@@ -93,6 +93,10 @@ No final, consegui perceber melhor a evolução entre trabalhar com uma planilha
 
 Nessa atividade, Trabalhei com informações sobre cargos e profissões, organizando os dados em tabela com figuras. Com isso, consegui entender melhor como transformar dados em informações ainda mais visuais e acessíveis para analise e interpretação dos resultados.
 
+
+## Regressão linear Temperatura (Colab)
+[**Acessar o código do colab**]
+
 ## Regressão linear com Google Colab e Excel
 <img width="999" height="401" alt="image" src="https://github.com/user-attachments/assets/46ad95d4-622f-4e8a-ae7b-64630723435b" />
 
